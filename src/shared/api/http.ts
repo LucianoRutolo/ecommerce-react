@@ -1,4 +1,4 @@
-export const http = async (url: string, options?: RequestInit) => {
+export const http = async <T>(url: string, options?: RequestInit): Promise<T> => {
   const res = await fetch(url, {
     headers: {
       "Content-Type": "application/json",
